@@ -90,7 +90,8 @@ Item {
   }
 
   Variants {
-    model: Quickshell.screens
+    // Not on the invisible AI test screen: it would cover the apps being screenshotted.
+    model: Quickshell.screens.filter(s => s.name !== "AITEST")
 
     delegate: Component {
       PanelWindow {
