@@ -3,7 +3,7 @@
   "id": "admin.usagering",
   "name": "Claude usage ring",
   "version": "1.0.0",
-  "author": "admin",
+  "author": "David Grubešić",
   "description": "Always-visible ring in the top-left corner showing the Claude 5-hour session usage.",
   "kinds": [
     "panel"
